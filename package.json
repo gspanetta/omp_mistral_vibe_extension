@@ -1,0 +1,19 @@
+{
+  "name": "omp-vibe-extension",
+  "version": "1.0.0",
+  "description": "Mistral Vibe request metadata for oh-my-pi on the Mistral EU endpoint",
+  "type": "module",
+  "license": "MIT",
+  "omp": {
+    "extensions": ["./src/mistral-vibe-metadata.ts"]
+  },
+  "scripts": {
+    "check": "tsc --noEmit",
+    "test": "bun test"
+  },
+  "devDependencies": {
+    "@oh-my-pi/pi-coding-agent": "19.6.0",
+    "@types/bun": "^1.4.5",
+    "typescript": "^6.0.0"
+  }
+}
